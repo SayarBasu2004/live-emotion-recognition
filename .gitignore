@@ -1,0 +1,10 @@
+# Virtual environment
+emotion_env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
